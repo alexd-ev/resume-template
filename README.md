@@ -2,6 +2,10 @@
 ## Overview
 My personal LaTeX resume template uses a bibliography file for optional referees. Generates a compiled PDF file for viewing.
 
+## Page
+![Part 1](images/resume-template-part-1.png)
+![Part 2](images/resume-template-part-2.png)
+
 ## Technical Specification
 To build the latex project, an online LaTeX previewer can be used such as [Overleaf](https://www.overleaf.com/project). Alternatively, if building locally is desired, then a LaTeX distrubution such as [TeX Live](https://www.tug.org/texlive/acquire.html) is required. Download the latest released `alexds-resume-template.zip` archive found here: https://github.com/alexd-ev/resume-template/releases/latest. If using an online previewer upload the zip when creating a project. Otherwise, extract the files then run the compiler using `latexmk` by running this command in a terminal:
 ```bash
